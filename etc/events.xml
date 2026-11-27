@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <!-- Real-Time Product Sync -->
+    <event name="catalog_product_save_after">
+        <observer name="tiles_wms_sync_product" instance="TilesWms\Connector\Observer\SyncProductObserver" />
+    </event>
+
+    <!-- Real-Time Order Place -->
+    <event name="sales_order_place_after">
+        <observer name="tiles_wms_sync_order_place" instance="TilesWms\Connector\Observer\SyncOrderObserver" />
+    </event>
+    <event name="sales_model_service_quote_submit_success">
+        <observer name="tiles_wms_sync_order_quote" instance="TilesWms\Connector\Observer\SyncOrderObserver" />
+    </event>
+
+    <!-- Real-Time Order Status / Invoice / Shipment Update -->
+    <event name="sales_order_save_after">
+        <observer name="tiles_wms_sync_order_save" instance="TilesWms\Connector\Observer\SyncOrderObserver" />
+    </event>
+</config>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <tiles_wms>
+            <general>
+                <enabled>1</enabled>
+                <api_url>http://localhost:5000/api/v1/integrations/magento</api_url>
+                <api_key>wms_live_tiles_india_secret_key_123</api_key>
+                <auto_sync_products>1</auto_sync_products>
+                <auto_sync_orders>1</auto_sync_orders>
+            </general>
+        </tiles_wms>
+    </default>
+</config>
